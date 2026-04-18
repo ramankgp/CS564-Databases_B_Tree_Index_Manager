@@ -1,48 +1,54 @@
 <div align="center">
 
-# 💔 &nbsp; I'm Sorry, Dude. &nbsp; 💔
+<br/>
 
-*— a message from the bottom of my heart —*
+# 💔 &nbsp; I'm Sorry, Dude &nbsp; 💔
+
+### *— Need one more chance reee —*
+
+<br/>
+
+<img src="https://media.giphy.com/media/l3q2Hy33bOE7sVEha/giphy.gif" width="380" alt="I'm sorry" />
+
+<br/>
 
 </div>
 
 ---
 
-<div align="center">
+<br/>
 
-![I'm sorry](https://media.giphy.com/media/l3q2Hy33bOE7sVEha/giphy.gif)
+I know I messed up  and I mean that in every sense of the word.
 
-</div>
-
----
-
-&nbsp;
-
-I know I messed up. &nbsp;And I mean that in every sense of the word.
-
-> *"You do mean a lot to me."*
+> **"You do mean a lot to me."**
 >
-> — more than I probably ever showed, and that's entirely on me.
+> *I know I do stupid things, but hurting you would be the last thing I would ever think of!*
 
-&nbsp;
+<br/>
 
-What I did was completely idiotic. &nbsp;I know how much it would have hurt you, and I hate myself for it. &nbsp;The last thing I ever wanted was to be the reason you felt anything less than wonderful.
+What I did was completely idiotic. I know how much it would have hurt you, and I hate myself for it. The last thing I ever wanted was to be the reason you felt anything less than super duper amazing.
 
-&nbsp;
+<br/>
+
+---
 
 <div align="center">
+
+<br/>
 
 | &nbsp; | &nbsp; |
-|:---:|:---|
+| :---: | :--- |
 | 🌊 | *Please do forgive reee!* |
-| 🌟 | *Need my Lighthouse back in life ree :')* |
+| ⭐ | *Need my Lighthouse back in life ree :')* |
 | 💌 | *I'm sorry. Truly, deeply, sincerely sorry.* |
+
+<br/>
 
 </div>
 
-&nbsp;
-
 ---
+
+<br/>
 
 <div align="center">
 
@@ -50,53 +56,57 @@ What I did was completely idiotic. &nbsp;I know how much it would have hurt you,
 
 </div>
 
-&nbsp;
+<br/>
 
-```
+```js
 // Warning: this apology has been unit tested.
 // All edge cases of stubbornness have been handled.
 // No bugs. Just feelings.
 
-if (iScrewedUp == true) {
+if (iScrewedUp === true) {
     regret++;
     apologize("sincerely");
-    bringBackMyLighthouse();  // critical function, do not remove
+    bringBackMyLighthouse();  // critical — do not remove
 }
 
-// TODO: be better. always.
+// TODO:  be better. always.
 // FIXME: my timing, my words, my everything.
-// NOTE: she.value === "the whole world"  ← this will never change
+// NOTE:  she.value === "the whole world"  ← this will never change
 ```
 
-&nbsp;
+<br/>
 
 <div align="center">
 
-*Words may lie — but code doesn't.*
-*And this code says: I'm sorry, and you mean everything.*
+*Words may lie, but code doesn't.*
+*And this code says: I'm sorry, and you mean everything. *
 
-&nbsp;
-
-> 🌊 *She's my Lighthouse.*
-> *And I was the ship dumb enough to sail away from it.*
-
-&nbsp;
-
-*"I'd git reset --hard to the moment before I messed up,*
-*but no time machine exists — so this apology will have to do."*
-
-</div>
-
-&nbsp;
+<br/>
 
 ---
 
-<div align="center">
+<br/>
 
-*Sometimes words aren't enough — but they're all I have right now.*
+> 🚢 &nbsp; *Thank you for always being my Lighthouse.*
+> *And I was the ship dumb enough to sail away from it.*
 
-&nbsp;
+<br/>
 
-❤️ &nbsp;&nbsp; ❤️ &nbsp;&nbsp; ❤️
+*"I'd `git reset --hard` to the moment before I messed up,*
+*but no time machine exists so this apology will have to do."*
+
+<br/>
+
+---
+
+<br/>
+
+*Please do approve this PR reee. Happy to address all the review comments! *
+
+<br/>
+
+❤️ &nbsp; ❤️ &nbsp; ❤️
+
+<br/>
 
 </div>
